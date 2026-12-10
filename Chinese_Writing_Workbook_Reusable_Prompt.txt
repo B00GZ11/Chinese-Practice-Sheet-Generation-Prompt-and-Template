@@ -1,7 +1,7 @@
 Create a complete, PRINT-READY Traditional Chinese (Taiwan) technical vocabulary and handwriting workbook from the materials I upload. I am also uploading a PDF named "Traditional_Chinese_Writing_Workbook_Template.pdf". Reproduce its overall page design and exercise format; the example vocabulary in that template is NOT an additional source of terms. The workbook must use the actual uploaded course content.
 
 GOAL
-Help an English-speaking student learn the Traditional Chinese technical vocabulary used in their course, recognize full terminology, pronounce it in Taiwan Mandarin (Zhuyin / 注音), understand it in English, and practice handwriting every distinct character.
+Help an English-speaking student learn the Traditional Chinese technical vocabulary used in their course, recognize full terminology, pronounce it in Taiwan Mandarin (Zhuyin / 注音) and Romanized Mandarin (Pinin / 拼音), understand it in English, and practice handwriting every distinct character.
 
 SOURCE RULES
 - Read and analyze all the uploaded chapters/slides/notes. Preserve their chapter numbers, topic groupings, section sequence, and original Chinese technical terms.
@@ -12,7 +12,7 @@ SOURCE RULES
 WORKBOOK STRUCTURE
 1. A4 portrait, white background, restrained navy/teal typography, fine gray-blue rules, readable Taiwan-style 楷體 (e.g. a compatible Biao Kai/Kai-style font). Embed fonts and check that Chinese and Zhuyin render correctly.
 2. Opening cover with course name, chapter numbers and titles, counted terms and distinct characters, instructions, and actual source-file names.
-3. Group vocabulary by the source's chapter and section/module. Every vocabulary page has a numbered table: TRADITIONAL CHINESE | ZHUYIN / 注音 | ENGLISH. Keep full compound terms together. Wrap long lines rather than truncating.
+3. Group vocabulary by the source's chapter and section/module. Every vocabulary page has a numbered table: TRADITIONAL CHINESE | ZHUYIN / 注音 and PINYIN / 拼音 | ENGLISH. Keep full compound terms together. Wrap long lines rather than truncating.
 4. After each section's vocabulary pages, provide character-practice pages. Include EVERY unique Han character appearing in the selected vocabulary, in order of first appearance. Practice a given character only once across the COMBINED workbook; do not omit a character just because it also appears in another term.
 5. Exactly FIVE character rows per practice page, each with: a three-digit running number; large 楷體 character; its context-appropriate Zhuyin; a concise English character meaning; 'Used in:' plus one or two authentic source terms; a row of EIGHT square practice cells (ONE dark printed model, TWO light pink tracing models, FIVE empty boxes with faint crosshairs); a QR code labeled 筆順 linking to that character's Ministry of Education (Taiwan) stroke-order search page. Make QR codes clickable links as well as scannable images. Use the official site: https://stroke-order.learningweb.moe.edu.tw/ . Verify character-specific destinations; if an entry is not supported, give a functional official search-page link rather than inventing a result.
 6. Add page numbers, chapter/module labels, useful section totals, and a final completion/review page. Do not split a character practice row across pages.
