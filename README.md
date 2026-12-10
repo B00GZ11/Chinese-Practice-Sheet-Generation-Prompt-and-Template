@@ -4,7 +4,7 @@ Download the Files in this repository and save it to either your phone or comput
 ---
 ## How to Use the Chinese Writing Workbook Template
 Step 1: Prepare the Files
-Download and extract the Chinese Writing Workbook Starter Kit⁠.
+Download the [prompt](https://github.com/B00GZ11/Chinese-Practice-Sheet-Generation-Prompt-and-Template/blob/main/Chinese_Writing_Workbook_Reusable_Prompt.txt)
 
 The kit contains:
 - Traditional_Chinese_Writing_Workbook_Template.pdf — Reference layout and formatting.
