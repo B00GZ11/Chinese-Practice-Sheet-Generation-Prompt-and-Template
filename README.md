@@ -20,6 +20,7 @@ Step 3: Submit the Prompt
 1. Tell ChatGPT to read and follow the instructions in the attached .txt file. Alternatively you may want to open the file and copy/paste the prompt.
 - Note: I find that most devices struggle with copy and pasting a large volume of text, so if you run into issues with part of the prompt getting cut off you should just attatch the prompt file and direct ChatGPT to read and follow the instructions.  
 2. Hit enter.
+
 Step 4: Review the Generated Workbook
 Check that:
 - Traditional Chinese characters and Zhuyin render correctly.
@@ -28,6 +29,7 @@ Check that:
 - Stroke-order QR codes work. (on android you can long-press the home button to open google AI which can read the QRcode directly without needed to open it on a computer and use the phone's camera.)
 - Vocabulary is organized by chapter.
 Request corrections if necessary.
+
 Step 5: Download and Print
 1. Download the completed PDF workbook.
 2. Print on A4 paper at 100% scale or if you have a tablet you may want to download the workbook there and use that. This saves paper, but isn't as good for learning.
