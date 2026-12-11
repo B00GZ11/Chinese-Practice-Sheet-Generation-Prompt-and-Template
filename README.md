@@ -15,6 +15,7 @@ Step 2: Start a New Chat
 - Note: You do not have to exclusively use ChatGPT, but I usually get the best results with that specific LLM. 
 2. Upload the PDF template and prompt.
 3. Upload your course materials (PDF, PowerPoint, Word documents, etc.).
+  
 Step 3: Submit the Prompt
 1. Tell ChatGPT to read and follow the instructions in the attached .txt file. Alternatively you may want to open the file and copy/paste the prompt.
 - Note: I find that most devices struggle with copy and pasting a large volume of text, so if you run into issues with part of the prompt getting cut off you should just attatch the prompt file and direct ChatGPT to read and follow the instructions.  
